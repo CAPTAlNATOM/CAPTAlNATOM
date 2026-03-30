@@ -1,16 +1,17 @@
-## Hi there 👋
+<p align="center"> <img src=https://komarev.com/ghpvc/?username=CAPTAlNATOM&color=46a2da&label=atoms&style=plastic&abbreviated=true"/> </p>
 
-<!--
-**CAPTAlNATOM/CAPTAlNATOM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+⠀
+⠀
+⠀
+⠀
+⠀
+⠀
+⠀
+⠀
+⠀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+⠀⠀<p align="center"><img src="https://i.pinimg.com/736x/86/b7/53/86b7535753d0606fd25b8bdbfe8b977a.jpg" />
